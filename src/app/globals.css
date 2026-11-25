@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0a121d;
+  --color-navy-900: #101c2c;
+  --color-navy-800: #182940;
+  --color-navy-700: #223854;
+  --color-brand-red: #c8102e;
+  --color-brand-red-dark: #a20c24;
+  --color-brand-red-light: #e02846;
+  --color-charcoal: #252b33;
+  --color-soft-grey: #f4f6f8;
+  --color-muted-silver: #aeb6c1;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #101c2c;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #c8102e;
+    color: #ffffff;
+  }
+}
+
+/* Custom utility classes for corporate glassmorphism & subtle grid patterns */
+.bg-corporate-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 28, 44, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 28, 44, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(16, 28, 44, 0.08);
+}
+
+.glass-panel-dark {
+  background: rgba(16, 28, 44, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
