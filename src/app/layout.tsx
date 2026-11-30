@@ -10,11 +10,37 @@ import { getOrganizationJsonLd } from "@/lib/seo";
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY.website),
   title: {
-    default: "JSR Travels Pvt. Ltd. | Corporate Mobility & Employee Transportation",
+    default: "JSR Profile Page | Car Rental Services & Corporate Mobility – JSR Travels",
     template: "%s | JSR Travels Pvt. Ltd.",
   },
   description:
-    "JSR Travels Pvt. Ltd. — ISO certified corporate employee transportation, dedicated fleet management, and enterprise mobility across Coimbatore, Chennai, Bengaluru & Hyderabad.",
+    "Explore the JSR Profile Page for ISO-certified car rental services, corporate car hire, airport car rental, SUV, sedan & hatchback rental, and 24/7 car booking across Coimbatore, Chennai, Bengaluru & Hyderabad.",
+  openGraph: {
+    title: "JSR Profile Page | Car Rental Services & Corporate Mobility – JSR Travels",
+    description:
+      "Official JSR Profile Page by JSR Travels Pvt. Ltd. — chauffeur-driven car rental, corporate car rental, luxury cars, SUVs, sedans, and hatchbacks across South India.",
+    url: COMPANY.website,
+    siteName: COMPANY.name,
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: `${COMPANY.website}/images/hero-fleet.jpg`,
+        secureUrl: `${COMPANY.website}/images/hero-fleet.jpg`,
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "JSR Profile Page — JSR Travels Corporate Car Rental Fleet",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "JSR Profile Page | Car Rental Services & Corporate Mobility",
+    description:
+      "Official JSR Profile Page for chauffeur-driven car hire, corporate car rental, airport transfers, and fleet booking across South India.",
+    images: [`${COMPANY.website}/images/hero-fleet.jpg`],
+  },
 };
 
 export default function RootLayout({

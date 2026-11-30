@@ -8,9 +8,12 @@ import { ServiceIcon } from "@/components/ServiceIcon";
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 
 export const metadata = buildPageMetadata({
-  title: "Corporate Mobility & Employee Transportation Services",
+  title: "Car Rental Services & Corporate Mobility | Chauffeur & Airport Car Rental",
   description:
-    "Explore JSR Travels' 9 enterprise mobility services: Employee Transportation Solutions (ETS), Corporate Car Rental, Dedicated Fleet, Airport Transfers, Events, and Group Transport.",
+    "Explore car rental services on the JSR Profile Page: chauffeur driven car rental, corporate car rental, airport car rental, luxury car rental, long term & short term car hire.",
+  ogTitle: "Car Rental Services & Corporate Mobility | JSR Travels Pvt. Ltd.",
+  ogDescription:
+    "Book corporate car rental, airport car rental, luxury car rental, employee transportation, and 24/7 cabs on call across South India.",
   path: "/services",
 });
 

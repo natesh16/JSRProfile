@@ -7,9 +7,12 @@ import { COMPANY } from "@/data/company";
 import { Reveal } from "@/components/MotionPrimitives";
 
 export const metadata = buildPageMetadata({
-  title: "Contact & Business Enquiry | Request a Corporate Proposal",
+  title: "Car Booking & Business Enquiry | Car Rental Near Me in South India",
   description:
-    "Contact JSR Travels Pvt. Ltd. for corporate employee transportation, dedicated fleet management, car rentals, vehicle attachment, or careers. Call +91 73736 49991.",
+    "Complete your car booking on the JSR Profile Page for corporate car rental, airport car rental, SUV or sedan rental, and long term car hire. Call +91 73736 49991.",
+  ogTitle: "Car Booking & Corporate Enquiry | JSR Travels Pvt. Ltd.",
+  ogDescription:
+    "Request a quote for corporate car rental, airport transfers, short-term or long-term vehicle rental across Coimbatore, Chennai, Bengaluru & Hyderabad.",
   path: "/contact",
 });
 

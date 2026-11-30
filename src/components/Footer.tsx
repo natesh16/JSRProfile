@@ -7,7 +7,7 @@ import { BrandLogo } from "./BrandLogo";
 export function Footer() {
   return (
     <footer className="bg-navy-900 text-white border-t border-white/10">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 pt-16 pb-44 sm:px-6 lg:px-8 sm:pb-40">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand & Positioning */}
           <div className="lg:col-span-4 space-y-5">
@@ -103,13 +103,33 @@ export function Footer() {
         </div>
 
         {/* Bottom Legal Bar */}
-        <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-silver">
-          <p>
-            © {new Date().getFullYear()} {COMPANY.name} All rights reserved.
-          </p>
-          <p className="text-center sm:text-right">
-            Operational Hubs: Coimbatore • Chennai • Bengaluru • Hyderabad
-          </p>
+        <div className="mt-14 pt-8 border-t border-white/10 text-xs text-muted-silver">
+          <div className="flex flex-col flex-wrap items-center justify-between gap-x-6 gap-y-3 sm:flex-row">
+            <p>
+              © {new Date().getFullYear()} {COMPANY.name} All rights reserved.
+            </p>
+            <p className="text-center sm:text-right">
+              Operational Hubs: Coimbatore • Chennai • Bengaluru • Hyderabad
+            </p>
+          </div>
+
+          {/* Design & Development Credit — own centered row, always clear of floating contact buttons */}
+          <div className="mt-4 flex justify-center pt-4 border-t border-white/5">
+            <a
+              href="https://natesh.online"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red-light"
+            >
+              <span>
+                Design &amp; Development by{" "}
+                <span className="font-semibold text-white/90 transition-colors group-hover:text-brand-red-light">
+                  natesh.online
+                </span>
+              </span>
+              <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+          </div>
         </div>
       </div>
     </footer>

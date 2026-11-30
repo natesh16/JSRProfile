@@ -9,9 +9,12 @@ import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives
 import { SectionHeader } from "@/components/SectionHeader";
 
 export const metadata = buildPageMetadata({
-  title: "Corporate Fleet Management | 1,400+ Vehicles Across 7 Categories",
+  title: "Vehicle Rental Fleet | Hatchback, Sedan, SUV & Luxury Car Rental",
   description:
-    "Explore JSR Travels' 1,400+ corporate fleet spanning Hatchbacks, Sedans, Luxury Sedans, SUVs/MUVs, 12-Seaters, Tempo Travellers, and Luxury Coaches.",
+    "Browse 1,400+ vehicles on the JSR Profile Page: hatchback rental, sedan rental, SUV rental, luxury car rental, Tempo Travellers, and 50-seater corporate coaches.",
+  ogTitle: "1,400+ Vehicle Rental Fleet | Hatchback, Sedan, SUV & Luxury Car Hire",
+  ogDescription:
+    "Explore JSR Travels' multi-tier vehicle rental fleet for affordable car rental, family car rental, executive travel, and corporate campus shuttles.",
   path: "/fleet",
 });
 

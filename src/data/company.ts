@@ -794,3 +794,63 @@ export const ENQUIRY_CATEGORIES = [
   "Careers",
   "General Enquiries",
 ] as const;
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+  tag: string;
+}
+
+export const HOME_FAQS: FaqItem[] = [
+  {
+    tag: "Affordable Rental",
+    question: "What are the cheapest car rental services in Coimbatore?",
+    answer:
+      "For travelers and organizations looking for the cheapest car rental services in Coimbatore without compromising safety or vehicle hygiene, economy hatchbacks and standard corporate sedans offer the best value. At JSR Travels Pvt. Ltd., our hatchback and sedan rental packages feature transparent rate cards, zero sub-vendor markups, and well-maintained, sanitized vehicles operating from our Coimbatore hub. Call +91 73736 49991 or submit an enquiry for an affordable short-term or long-term quote.",
+  },
+  {
+    tag: "Chauffeur Driven",
+    question: "How does car rental in Coimbatore with driver work?",
+    answer:
+      "JSR Travels provides 24/7 car rental in Coimbatore with driver across hatchbacks, sedans, luxury sedans, SUVs, Tempo Travellers, and coaches. Built on an own-cum-driver model since 2018, every vehicle is paired with a uniformed, background-verified, Suraksha-trained chauffeur who undergoes daily breathalyzer screening and quarterly POSH training. Trips include real-time GPS and IVMS monitoring plus digital trip sheets for airport transfers, daily office commutes, outstation visits, and corporate travel.",
+  },
+  {
+    tag: "Pricing Comparison",
+    question:
+      "What determines self drive rental cars in Coimbatore price compared to chauffeur-driven cabs?",
+    answer:
+      "When comparing self drive rental cars in Coimbatore price against chauffeur-driven rentals, self-drive rates typically factor in base rental duration, refundable security deposits, mileage caps, fuel, and renter liability for tolls or minor damage. JSR Travels operates exclusively as a chauffeur-driven corporate and executive car rental provider—meaning your quote covers a verified driver, preventive maintenance, and 24/7 command-desk support with no self-drive deposit or driving fatigue. Contact our desk for a customized rate card.",
+  },
+  {
+    tag: "Executive & VIP",
+    question: "What luxury car rental services in Coimbatore are available?",
+    answer:
+      "Our luxury car rental services in Coimbatore are tailored for CXOs, board members, international delegations, and VIP corporate hospitality. JSR Travels offers immaculate luxury sedans and premium executive SUVs driven by senior, hospitality-trained chauffeurs with white-glove presentation, priority dispatch, and custom full-day standby packages for airport pickups, corporate summits, and executive itineraries.",
+  },
+  {
+    tag: "Driver Policy",
+    question: "Do you offer car rental services in Coimbatore without driver?",
+    answer:
+      "No—JSR Travels Pvt. Ltd. specializes exclusively in chauffeur-driven car rental rather than car rental services in Coimbatore without driver. Our own-cum-driver model with 600+ verified chauffeurs ensures strict statutory compliance, daily pre-trip safety briefings, breathalyzer screening, and 95%+ On-Time Arrival, giving families, corporate guests, and business travelers a safer, hassle-free alternative to self-drive cars.",
+  },
+  {
+    tag: "Chauffeur Advantage",
+    question:
+      "How does JSR compare to the best self drive car rental in Coimbatore?",
+    answer:
+      "Travelers researching the best self drive car rental in Coimbatore often choose JSR Travels' chauffeur-driven service when reliability, safety governance, and convenience matter most. Instead of navigating unfamiliar traffic or managing parking and deposits yourself, you get an ISO-certified fleet of 1,400+ vehicles, live GPS and Info Track IVMS monitoring, instant replacement backup, and 24/7 support from our 5,500 sq. ft. Coimbatore headquarters.",
+  },
+  {
+    tag: "Family & Group",
+    question:
+      "What are the best car rental services in Coimbatore for family travel?",
+    answer:
+      "For car rental services in Coimbatore for family trips, outstation visits, and airport pickups, JSR Travels recommends our 6-to-7-seater SUVs and MUVs or 12-seater and Tempo Traveller vehicles (up to 26 passengers). Every family-friendly vehicle features air-conditioned cabins, generous luggage space, daily sanitization, GPS tracking, and courteous, background-verified chauffeurs for a comfortable, stress-free journey.",
+  },
+  {
+    tag: "Short-Term Booking",
+    question: "Can I book a one day car rental in Coimbatore with driver?",
+    answer:
+      "Yes, you can easily book a one day car rental in Coimbatore with driver through our 24/7 Cabs on Call and short-term rental desk. Whether you need a hatchback, sedan, SUV, or luxury sedan for single-day business meetings, local errands, or Coimbatore airport pickups and drops, our team provides rapid dispatch, digital trip confirmation, and transparent billing.",
+  },
+];

@@ -9,9 +9,14 @@ import { SUSTAINABILITY_PILLARS } from "@/data/company";
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 
 export const metadata = buildPageMetadata({
-  title: "Sustainability | EV, CNG & Go Green Corporate Fleet Initiatives",
+  title: "EV & CNG Vehicle Rental | Sustainable Car Rental Services",
   description:
-    "JSR Travels' Go Green sustainability program integrates Electric Vehicles (EVs), CNG fleets, route optimization, idle-time telemetry, and eco-driving training.",
+    "JSR Travels' Go Green program integrates Electric Vehicles (EVs), CNG car hire, route optimization, and idle-time telemetry for cleaner corporate vehicle rental.",
+  ogTitle: "Go Green EV & CNG Fleet | Sustainable Car Rental – JSR Travels",
+  ogDescription:
+    "Lower your campus commute footprint with EV and CNG car rental services from JSR Travels Pvt. Ltd.",
+  imageUrl: "/images/ev-sustainability.jpg",
+  imageAlt: "JSR Travels electric vehicles and corporate shuttle fleet",
   path: "/sustainability",
 });
 

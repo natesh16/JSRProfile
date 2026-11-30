@@ -29,9 +29,14 @@ import {
 } from "@/data/company";
 
 export const metadata = buildPageMetadata({
-  title: "About JSR Travels Pvt. Ltd. | Leadership, Journey & Infrastructure",
+  title: "JSR Profile Page & Company Overview | Car Rental Company Since 2018",
   description:
-    "Established in 2018, JSR Travels Pvt. Ltd. is an ISO-certified corporate mobility partner operating 1,400+ vehicles across 40+ corporate locations in South India.",
+    "Read the JSR Profile Page overview: an ISO-certified car rental company operating 1,400+ vehicles for corporate car rental, long term car rental, and employee mobility across South India.",
+  ogTitle: "About JSR Travels | Official JSR Profile Page & Car Rental Company",
+  ogDescription:
+    "Established in 2018, JSR Travels Pvt. Ltd. operates 1,400+ vehicles across Coimbatore, Chennai, Bengaluru, and Hyderabad with zero sub-vendor dependency.",
+  imageUrl: "/images/executive-chauffeur.jpg",
+  imageAlt: "JSR Travels uniformed chauffeur beside corporate sedan",
   path: "/about",
 });
 

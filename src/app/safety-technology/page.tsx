@@ -19,9 +19,14 @@ import { SAFETY_INITIATIVES, TECH_INITIATIVES, OUR_GOALS, COMPLIANCE_STATUTORY }
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 
 export const metadata = buildPageMetadata({
-  title: "Safety & Technology | IVMS, GPS & Driver Governance",
+  title: "Safety & GPS Technology | Chauffeur Driven Car Rental Governance",
   description:
-    "Discover JSR Travels' safety-first corporate mobility framework: daily breathalyzer screening, Suraksha induction, POSH training, Info Track IVMS, and camera-based driver monitoring.",
+    "Safe chauffeur driven car rental and vehicle rental backed by daily breathalyzer screening, Suraksha induction, POSH training, Info Track IVMS, and 24/7 GPS tracking.",
+  ogTitle: "Safety & GPS Telemetry | Chauffeur Driven Car Rental – JSR Travels",
+  ogDescription:
+    "Explore how Info Track IVMS, in-cab cameras, and Suraksha driver training make JSR Travels a safer car rental company across South India.",
+  imageUrl: "/images/command-center.jpg",
+  imageAlt: "JSR Travels 24/7 GPS and IVMS fleet command center",
   path: "/safety-technology",
 });
 

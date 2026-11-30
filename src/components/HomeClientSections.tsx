@@ -38,6 +38,7 @@ import {
 import { SectionHeader } from "./SectionHeader";
 import { ServiceIcon } from "./ServiceIcon";
 import { OrgChartFlow } from "./OrgChartFlow";
+import { FaqSection } from "./FaqSection";
 
 const WORKFLOW_STEPS = [
   {
@@ -111,7 +112,7 @@ export function HomeClientSections() {
         >
           <Image
             src="/images/hero-fleet.jpg"
-            alt="JSR Travels corporate fleet outside modern South Indian IT campus"
+            alt="JSR Profile Page — JSR Travels corporate car rental fleet outside modern South Indian IT campus"
             fill
             priority
             sizes="100vw"
@@ -131,7 +132,7 @@ export function HomeClientSections() {
                 className="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-white backdrop-blur-md"
               >
                 <span className="h-2 w-2 rounded-full bg-brand-red animate-pulse" />
-                ISO Certified • Est. 2018 • South India Enterprise Mobility
+                JSR Profile Page • ISO Certified Car Rental Company • Est. 2018
               </motion.div>
 
               <motion.h1
@@ -140,9 +141,9 @@ export function HomeClientSections() {
                 transition={{ duration: 0.65, delay: 0.1 }}
                 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-[3.75rem] lg:leading-[1.08]"
               >
-                Smarter Corporate Mobility.{" "}
+                JSR Profile Page: Smarter{" "}
                 <span className="text-brand-red-light">
-                  Safer Employee Journeys.
+                  Car Rental &amp; Corporate Mobility.
                 </span>
               </motion.h1>
 
@@ -152,8 +153,9 @@ export function HomeClientSections() {
                 transition={{ duration: 0.65, delay: 0.2 }}
                 className="max-w-2xl text-base sm:text-xl leading-relaxed text-slate-200"
               >
-                Delivering reliable, technology-enabled employee transportation
-                and corporate mobility solutions across South India.
+                Explore the official JSR Profile Page for reliable car rental
+                services, chauffeur-driven car hire, corporate car rental,
+                airport transfers, and 24/7 car booking across South India.
               </motion.p>
 
               <motion.div
@@ -302,7 +304,7 @@ export function HomeClientSections() {
                 <GsapParallax>
                   <Image
                     src="/images/executive-chauffeur.jpg"
-                    alt="Uniformed JSR Travels corporate chauffeur beside executive sedan"
+                    alt="Uniformed chauffeur driven car rental executive sedan by JSR Travels"
                     width={900}
                     height={620}
                     className="w-full h-[360px] sm:h-[430px] object-cover"
@@ -475,7 +477,7 @@ export function HomeClientSections() {
                 <div className="relative h-44 w-full overflow-hidden">
                   <Image
                     src={fleet.image}
-                    alt={`${fleet.name} corporate fleet category`}
+                    alt={`${fleet.name} vehicle rental and corporate car hire category`}
                     fill
                     sizes="(max-width: 768px) 100vw, 25vw"
                     className="object-cover transition-transform duration-500 hover:scale-105"
@@ -509,7 +511,7 @@ export function HomeClientSections() {
               <div className="relative overflow-hidden rounded-2xl border border-white/15 shadow-2xl">
                 <Image
                   src="/images/command-center.jpg"
-                  alt="JSR Travels centralized GPS and IVMS monitoring command center"
+                  alt="JSR Travels centralized GPS and IVMS monitoring command center for car rental services"
                   width={900}
                   height={620}
                   className="w-full h-[360px] sm:h-[420px] object-cover"
@@ -747,7 +749,124 @@ export function HomeClientSections() {
         </div>
       </section>
 
-      {/* 10. BUSINESS ENQUIRY CTA */}
+      {/* 10. JSR PROFILE PAGE — 600-WORD SEO OVERVIEW & CAR BOOKING GUIDE */}
+      <section
+        id="jsr-profile-guide"
+        aria-labelledby="jsr-profile-guide-heading"
+        className="py-20 sm:py-24 bg-white border-t border-navy-900/10"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-3xl">
+              <div className="inline-flex items-center gap-2 rounded-full bg-brand-red/10 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.14em] text-brand-red">
+                <span className="h-1.5 w-1.5 rounded-full bg-brand-red" />
+                JSR Profile Page &amp; Mobility Guide
+              </div>
+              <h2
+                id="jsr-profile-guide-heading"
+                className="mt-4 font-display text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl lg:text-[2.6rem] lg:leading-[1.15]"
+              >
+                JSR Profile Page: Your Complete Guide to Corporate &amp; Personal Car Rental
+              </h2>
+              <p className="mt-4 text-base sm:text-lg leading-relaxed text-charcoal/80">
+                Everything procurement teams, executives, and travelers need to compare vehicle categories, evaluate safety compliance, and initiate verified car booking across South India.
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <Reveal className="lg:col-span-12 rounded-2xl border border-navy-900/10 bg-soft-grey/60 p-7 sm:p-9 space-y-4">
+              <h3 className="font-display text-xl sm:text-2xl font-bold text-navy-900">
+                About the JSR Profile Page &amp; Digital Car Booking Platform
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-charcoal/85">
+                Welcome to the official JSR Profile Page, the centralized digital resource of{" "}
+                <Link href="/about" className="font-semibold text-brand-red hover:underline">
+                  JSR Travels Pvt. Ltd.
+                </Link>{" "}
+                built to simplify how businesses and travelers evaluate{" "}
+                <strong>car rental services</strong> and complete fast, transparent{" "}
+                <strong>car booking</strong> across South India. Designed as an all-in-one fleet discovery and corporate mobility tool, this JSR Profile Page brings together live operational capacity, statutory compliance benchmarks, EV and CNG sustainability options, and regional dispatch coverage across Coimbatore, Chennai, Bengaluru, and Hyderabad. Whether you want to{" "}
+                <strong>rent a car</strong> for an executive schedule, assess an ISO-certified{" "}
+                <strong>car rental company</strong> for daily employee commutes, or coordinate dependable{" "}
+                <strong>vehicle rental</strong> for visiting leadership, our platform helps you compare fleet specifications, verify driver governance, review client SLA benchmarks, and match the right vehicle class to your exact itinerary and budget with zero intermediary delays.
+              </p>
+            </Reveal>
+
+            <Reveal delay={0.05} className="lg:col-span-6 rounded-2xl border border-navy-900/10 bg-white p-7 sm:p-8 shadow-sm space-y-3.5">
+              <h3 className="font-display text-xl font-bold text-navy-900">
+                Hatchback, Sedan, SUV &amp; Luxury Car Rental Options
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-charcoal/85">
+                Through our{" "}
+                <Link href="/fleet" className="font-semibold text-brand-red hover:underline">
+                  1,400+ vehicle fleet
+                </Link>
+                , the JSR Profile Page supports every category of{" "}
+                <strong>car rental</strong> and <strong>car hire</strong>. Budget-conscious commuters looking for{" "}
+                <strong>affordable car rental</strong> or <strong>cheap car hire</strong> value without sacrificing safety can choose agile{" "}
+                <strong>hatchback rental</strong> units for city travel or comfortable{" "}
+                <strong>sedan rental</strong> models for daily business appointments. For outstation plant visits, group itineraries, and spacious{" "}
+                <strong>family car rental</strong> trips, our{" "}
+                <strong>SUV rental</strong> and MUV category provides ample legroom and highway stability. When CXOs, board members, or VIP guests require elevated comfort, our{" "}
+                <strong>luxury car rental</strong> division delivers immaculate executive sedans backed by senior hospitality chauffeurs and priority dispatch coordination.
+              </p>
+            </Reveal>
+
+            <Reveal delay={0.1} className="lg:col-span-6 rounded-2xl border border-navy-900/10 bg-white p-7 sm:p-8 shadow-sm space-y-3.5">
+              <h3 className="font-display text-xl font-bold text-navy-900">
+                Chauffeur Driven Car Rental vs. Self Drive Alternatives
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-charcoal/85">
+                Travelers searching for <strong>car rental near me</strong> frequently weigh{" "}
+                <strong>self drive car rental</strong> against{" "}
+                <strong>chauffeur driven car rental</strong>. While self drive car rental leaves passengers managing dense urban traffic, parking, fuel reconciliation, and route fatigue alone, JSR Travels specializes in professionally managed chauffeur driven car rental powered by 600+ background-verified drivers. Supported by our{" "}
+                <Link href="/safety-technology" className="font-semibold text-brand-red hover:underline">
+                  safety and IVMS telemetry stack
+                </Link>
+                , every chauffeur completes daily breathalyzer screening, Suraksha road-safety induction, and quarterly POSH training. This own-cum-driver governance ensures punctual arrivals, zero sub-vendor uncertainty, and stress-free productivity on every trip.
+              </p>
+            </Reveal>
+
+            <Reveal delay={0.15} className="lg:col-span-6 rounded-2xl border border-navy-900/10 bg-white p-7 sm:p-8 shadow-sm space-y-3.5">
+              <h3 className="font-display text-xl font-bold text-navy-900">
+                Corporate, Airport, Short-Term &amp; Long-Term Car Hire
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-charcoal/85">
+                Our{" "}
+                <Link href="/services" className="font-semibold text-brand-red hover:underline">
+                  enterprise mobility services
+                </Link>{" "}
+                cover <strong>corporate car rental</strong>, flight-tracked{" "}
+                <strong>airport car rental</strong>, <strong>short term car rental</strong>, and{" "}
+                <strong>long term car rental</strong> contracts tailored for HR, admin, and procurement teams. Organizations running ongoing projects, manufacturing plants, or 24/7 IT campus shifts rely on our long term car rental programs with dedicated site managers, route optimization, and standby replacement vehicles, while visiting teams use short term car rental for single-day meetings, corporate conferences, campus shuttles, and seamless airport pickups and drops.
+              </p>
+            </Reveal>
+
+            <Reveal delay={0.2} className="lg:col-span-6 rounded-2xl border border-navy-900/10 bg-white p-7 sm:p-8 shadow-sm space-y-3.5">
+              <h3 className="font-display text-xl font-bold text-navy-900">
+                24/7 Dispatch, Live GPS &amp; Transparent Car Booking
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-charcoal/85">
+                Unlike unverified listings when searching for car rental near me, the JSR Profile Page connects you directly with a 24/7 centralized command desk delivering 95%+ On-Time Arrival, 100% On-Time Departure, QRT surprise audits, and paperless mobile-app digital trip sheets. Backed by an own-cum-driver fleet model since 2018 and trusted by 40+ corporate locations, our platform ensures transparent billing and consistent ride quality. Whether you need an{" "}
+                <Link href="/sustainability" className="font-semibold text-brand-red hover:underline">
+                  eco-friendly EV or CNG fleet
+                </Link>{" "}
+                or rapid city dispatch, use our{" "}
+                <Link href="/contact" className="font-semibold text-brand-red hover:underline">
+                  online car booking enquiry desk
+                </Link>{" "}
+                to select your preferred hatchback, sedan, SUV, or luxury vehicle, specify your city and shift schedule, and receive a transparent corporate or personal rate proposal within hours.
+              </p>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 11. COIMBATORE CAR RENTAL FAQ SECTION */}
+      <FaqSection />
+
+      {/* 12. BUSINESS ENQUIRY CTA */}
       <section className="py-20 bg-navy-900 text-white relative overflow-hidden">
         <div className="absolute right-0 top-0 h-full w-1/2 bg-gradient-to-l from-brand-red/15 to-transparent pointer-events-none" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

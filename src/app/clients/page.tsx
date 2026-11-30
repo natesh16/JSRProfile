@@ -8,9 +8,12 @@ import { CORPORATE_CLIENTS } from "@/data/company";
 import { Reveal } from "@/components/MotionPrimitives";
 
 export const metadata = buildPageMetadata({
-  title: "Corporate Clients | Trusted by 40+ Enterprise Organizations",
+  title: "Corporate Car Rental Clients | Trusted by 40+ Enterprise Organizations",
   description:
-    "JSR Travels Pvt. Ltd. serves leading IT, healthcare, BFSI, manufacturing, and government organizations including Infosys, Ford, BNP Paribas, NTT DATA, Saint-Gobain, and SIDBI.",
+    "JSR Travels serves 40+ corporate locations including Infosys, Ford, BNP Paribas, NTT DATA, Saint-Gobain, and SIDBI with reliable corporate car rental and employee transport.",
+  ogTitle: "Corporate Clients | JSR Travels Car Rental & Enterprise Mobility",
+  ogDescription:
+    "Discover the 40+ global and Indian organizations trusting JSR Travels for daily employee transportation and corporate car hire.",
   path: "/clients",
 });
 
